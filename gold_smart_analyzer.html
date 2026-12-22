@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>محلل الذهب الذكي</title>
+<style>
+:root{--bg:#0b1220;--panel:#121d30;--panel2:#17243a;--text:#edf3fb;--muted:#9aabc1;--gold:#e6b84f;--line:#26364e;--green:#20c997;--red:#ff647c}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#0b1220,#101b2d);color:var(--text);font-family:Tahoma,Arial,sans-serif}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px 5%;border-bottom:1px solid var(--line);background:#0b1220dd;position:sticky;top:0;z-index:5}
+.brand{display:flex;gap:12px;align-items:center}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#f6d77b,#b77b19);display:grid;place-items:center;color:#172033;font-size:23px;font-weight:bold}
+h1{font-size:19px;margin:0}.sub{font-size:12px;color:var(--muted);margin-top:4px}.status{font-size:12px;color:var(--green);border:1px solid #1c755e;padding:7px 11px;border-radius:20px}
+main{max-width:1200px;margin:26px auto;padding:0 18px}.intro{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:18px}.intro h2{font-size:25px;margin:0 0 7px}.intro p{margin:0;color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(260px,.8fr);gap:16px}.card{background:linear-gradient(160deg,#142137,#101a2b);border:1px solid var(--line);border-radius:17px;padding:17px;box-shadow:0 12px 35px #0002}.card h3{margin:0 0 14px;font-size:15px}.chart{height:530px;overflow:hidden;border-radius:12px;background:#0c1524}.tradingview-widget-container,.tradingview-widget-container__widget{height:100%;width:100%}
+.price{font-size:29px;font-weight:700;color:var(--gold);direction:ltr;text-align:right}.tiny{font-size:12px;color:var(--muted);margin-top:5px}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:13px}.metric{background:var(--panel2);padding:12px;border-radius:12px}.metric span{display:block;color:var(--muted);font-size:11px;margin-bottom:7px}.metric strong{font-size:16px;direction:ltr;display:block}
+.signal{border-radius:12px;padding:14px;background:#1a293d;border:1px solid #31445e}.signal strong{font-size:18px}.signal p{color:var(--muted);font-size:12px;line-height:1.7;margin:8px 0 0}.wait{color:var(--gold)}.levels{display:grid;gap:9px;margin-top:14px}.level{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:9px 0;font-size:13px}.level b{direction:ltr}
+.note{margin-top:16px;padding:13px;border-radius:12px;background:#352b17;border:1px solid #6d5524;color:#f3d99b;font-size:12px;line-height:1.7}
+footer{max-width:1200px;margin:18px auto 30px;padding:0 18px;color:var(--muted);font-size:11px;line-height:1.8}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.chart{height:430px}.intro{align-items:start;flex-direction:column}header{padding:14px 18px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><div class="logo">Au</div><div><h1>محلل الذهب الذكي</h1><div class="sub">منصة متابعة وتحليل الذهب XAUUSD</div></div></div>
+ <div class="status">● واجهة أولية — ربط البيانات قيد الإعداد</div>
+</header>
+<main>
+ <section class="intro"><div><h2>لوحة مراقبة الذهب</h2><p>تابع حركة السعر والشارت في مكان واحد.</p></div><div class="sub">الأداة: XAUUSD · الإطار: 1 دقيقة</div></section>
+ <section class="grid">
+  <div class="card">
+   <h3>الشارت المباشر — الذهب مقابل الدولار</h3>
+   <div class="chart">
+    <div class="tradingview-widget-container">
+     <div class="tradingview-widget-container__widget"></div>
+     <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+     {"autosize":true,"symbol":"OANDA:XAUUSD","interval":"1","timezone":"Asia/Baghdad","theme":"dark","style":"1","locale":"ar_AE","allow_symbol_change":true,"calendar":false,"support_host":"https://www.tradingview.com"}
+     </script>
+    </div>
+   </div>
+  </div>
+  <aside class="card">
+   <h3>قراءة الذكاء الاصطناعي</h3>
+   <div class="signal"><strong class="wait">بانتظار ربط محرك التحليل</strong><p>لن يعرض الموقع توصية شراء أو بيع وهمية. بعد ربط مصدر أسعار موثوق وخدمة التحليل، ستظهر هنا حالة الاتجاه وشروط الدخول والوقف والأهداف.</p></div>
+   <div class="metrics">
+    <div class="metric"><span>السعر الحالي</span><strong>يُحمّل من مزود البيانات</strong></div>
+    <div class="metric"><span>الاتجاه</span><strong>غير متاح بعد</strong></div>
+    <div class="metric"><span>الإطار الزمني</span><strong>M1</strong></div>
+    <div class="metric"><span>حالة النظام</span><strong>تجريبي</strong></div>
+   </div>
+   <h3 style="margin-top:20px">مستويات التحليل</h3>
+   <div class="levels"><div class="level"><span>منطقة الدعم</span><b>—</b></div><div class="level"><span>منطقة المقاومة</span><b>—</b></div><div class="level"><span>وقف الخسارة</span><b>—</b></div><div class="level"><span>الأهداف</span><b>—</b></div></div>
+   <div class="note">تنبيه: الشارت قد يتأخر أو يختلف عن سعر وسيطك. هذه الواجهة لا تنفذ صفقات ولا تقدم ضماناً للربح.</div>
+  </aside>
+ </section>
+</main>
+<footer>© محلل الذهب الذكي — نسخة أولية. يلزم إعداد مزود بيانات لحظية وخادم آمن لربط واجهة OpenAI API قبل تفعيل التحليل الآلي. لا تضع مفاتيح API داخل كود المتصفح.</footer>
+</body>
+</html>
